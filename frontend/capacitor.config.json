@@ -1,0 +1,9 @@
+{
+  "appId": "com.kunaalhong.draftassistant",
+  "appName": "fantasydraftong",
+  "webDir": "build",
+  "server": {
+    "url": "http://fantasy-draft-flame.vercel.app//",
+    "cleartext": true
+  }
+}
